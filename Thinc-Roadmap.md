@@ -1,4 +1,4 @@
-## To dos
+## ✅ To dos
 
 The following classes and functions are the main things still outstanding.
 
