@@ -7,3 +7,7 @@ The following classes and functions are the main things still outstanding.
 - [ ] **`memoize` function:** especially over word types
 - [ ] **Attention mechanisms**
 - [ ] **GPU support**: check and optimise
+- [ ] Use pip for model installation and export
+- [ ] Benchmarks, especially on CPU
+- [ ] Heuristics for hyperparameter recommendation, e.g. recommend network width based on number of training examples
+- [ ] More data sets
